@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Bunny Keychain",
+    "description": "A tiny bunny friend to add a little cuteness to your keys or bag.",
+    "type": "free",
+    "emoji": "🐰",
+    "image": "",
+    "pdf": "",
+    "price": ""
+  },
+  {
+    "title": "Sweet Teddy",
+    "description": "A cuddly amigurumi project for your next slow and cozy day.",
+    "type": "paid",
+    "emoji": "🧸",
+    "image": "",
+    "pdf": "",
+    "price": "Coming soon"
+  },
+  {
+    "title": "Berry Bestie",
+    "description": "A sweet little make for anyone who loves cute crochet creations.",
+    "type": "paid",
+    "emoji": "🍓",
+    "image": "",
+    "pdf": "",
+    "price": "Coming soon"
+  }
+]
