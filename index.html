@@ -1,59 +1,637 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6efff">
 <meta name="description" content="Cute crochet patterns and handmade inspiration from Yumika's Atelier.">
 <title>Yumika's Atelier ♡ Crochet patterns</title>
+
 <style>
-:root{--deep:#7653a6;--ink:#514466;--muted:#857995;--pale:#f7f1ff;--pink:#f8e9f4;--line:#eadff7;--shadow:0 12px 35px rgba(111,77,151,.10)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"Trebuchet MS","Segoe UI",sans-serif;background:linear-gradient(180deg,#fbf8ff,#fffafd 55%,#f8f2ff)}
-a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:rgba(255,253,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;color:var(--deep);font-weight:800;font-size:1.15rem}.brand-mark{width:40px;height:40px;display:grid;place-items:center;border-radius:14px;background:var(--pale);font-size:1.35rem}
-nav{display:flex;gap:25px;color:#756586;font-size:.95rem}nav a:hover{color:var(--deep)}.menu{display:none;border:0;background:var(--pale);color:var(--deep);padding:10px 13px;border-radius:12px}
-.hero{padding:60px 0 42px}.hero-card{border:1px solid var(--line);border-radius:32px;background:radial-gradient(circle at 85% 20%,#f3e5ff 0 15%,transparent 16%),radial-gradient(circle at 8% 95%,#fceaf5 0 17%,transparent 18%),linear-gradient(135deg,#f3eaff,#fff5fb 65%,#f8f2ff);box-shadow:var(--shadow);padding:clamp(30px,6vw,72px);display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:24px}
-.eyebrow{color:var(--deep);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.75rem}h1{font:600 clamp(2.5rem,6vw,4.7rem)/1.03 Georgia,serif;color:#704d9d;margin:14px 0}.hero p{color:#786b89;line-height:1.75;max-width:540px;font-size:1.05rem}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:999px;padding:13px 22px;background:var(--deep);color:white;font-weight:700;box-shadow:0 7px 18px #7653a633}.btn.secondary{background:white;color:var(--deep);border:1px solid #dfd0f1;box-shadow:none}
-.hero-art{min-height:230px;display:grid;place-items:center;position:relative}.yarn{width:195px;height:195px;border-radius:50%;display:grid;place-items:center;font-size:6rem;background:linear-gradient(145deg,#d9c4fa,#b18add);box-shadow:inset -12px -15px 25px #8866b344,0 22px 35px #9876bd33}
-section{padding:32px 0 50px}.section-head{text-align:center;margin-bottom:25px}.section-head h2{font:600 clamp(1.8rem,4vw,2.5rem) Georgia,serif;color:#7653a6;margin:0 0 9px}.section-head p{color:var(--muted);margin:0}
-.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:22px 0 28px}.filter{border:1px solid var(--line);background:white;color:#79688c;padding:9px 16px;border-radius:999px}.filter.active,.filter:hover{background:#eee3fc;color:var(--deep);border-color:#d6c1f1}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.pattern{background:white;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 7px 22px #7653a60c}.pattern img,.pattern-art{width:100%;height:190px;object-fit:cover;display:grid;place-items:center;font-size:5rem;background:linear-gradient(135deg,#f2eaff,#fff0f8)}.pattern-body{padding:19px}.tag{display:inline-block;background:#f3eafd;color:#805eaa;padding:5px 10px;border-radius:999px;font-size:.75rem;font-weight:700}.tag.paid{background:#fceaf4;color:#a05d86}.pattern h3{margin:12px 0 7px;color:#66527e}.pattern p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.55;min-height:44px}.pattern-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:17px}.price{color:var(--deep);font-weight:800}.small-btn{display:inline-block;border:1px solid #dfd0f1;background:white;color:var(--deep);border-radius:999px;padding:8px 13px;font-weight:700}.empty{text-align:center;color:var(--muted);padding:25px}
-.note{margin-top:18px;padding:13px 16px;border-radius:14px;background:#fbf6ff;color:#78688a;font-size:.88rem}
-.about{display:grid;grid-template-columns:.7fr 1.3fr;align-items:center;gap:28px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px}.about-icon{background:var(--pale);min-height:180px;display:grid;place-items:center;border-radius:20px;font-size:5rem}.about h2,.newsletter h2{color:var(--deep);font:600 2rem Georgia,serif;margin:0 0 10px}.about p,.newsletter p{color:var(--muted);line-height:1.75}
-.newsletter{text-align:center;background:linear-gradient(135deg,#eee4ff,#fff0f7);border:1px solid var(--line);border-radius:28px;padding:38px 22px}.signup{display:flex;gap:8px;max-width:440px;margin:20px auto 0}.signup input{min-width:0;flex:1;border:1px solid #dfd0f1;border-radius:999px;padding:13px 17px}.signup button{border:0;border-radius:999px;padding:0 20px;background:var(--deep);color:white;font-weight:700}
-footer{padding:28px 0 38px;color:#8b7b9d;text-align:center;font-size:.88rem}footer strong{color:var(--deep)}.hidden{display:none!important}
-@media(max-width:760px){.hero-card{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.actions{justify-content:center}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 24px;border-bottom:1px solid var(--line);flex-direction:column}nav.open{display:flex}.menu{display:block}}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.signup{flex-direction:column}.signup button{padding:13px}}
-</style>
-</head>
-<body>
-<header><div class="wrap nav"><a class="brand" href="#home"><span class="brand-mark">🧶</span>Yumika's Atelier ♡</a><button class="menu" id="menu">☰</button><nav id="nav"><a href="#home">Home</a><a href="#patterns">Patterns</a><a href="#about">About</a><a href="#newsletter">Stay in touch</a></nav></div></header>
-<main>
-<div class="wrap hero" id="home"><div class="hero-card"><div><div class="eyebrow">♡ a little handmade happiness ♡</div><h1>Welcome to<br>Yumika's Atelier</h1><p>A cozy little corner filled with crochet patterns, tiny treasures and lots of handmade love. Pick up your hook and let's make something adorable!</p><div class="actions"><a class="btn" href="#patterns">Explore patterns ✧</a><a class="btn secondary" href="#about">Meet the maker</a></div></div><div class="hero-art"><div class="yarn">🧶</div></div></div></div>
-<section class="wrap" id="patterns"><div class="section-head"><h2>Little patterns, lots of love ♡</h2><p>Find your next cozy crochet project.</p></div><div class="filters"><button class="filter active" data-filter="all">All patterns</button><button class="filter" data-filter="free">Free patterns</button><button class="filter" data-filter="paid">Premium patterns</button></div><div class="grid" id="patternGrid"><p class="empty">Loading patterns… ♡</p></div><div class="note">To add a pattern, upload its photo and PDF to GitHub, then add its details to <strong>patterns.json</strong>. See the README for the easy steps. Paid checkout will be connected after Stripe is set up.</div></section>
-<section class="wrap" id="about"><div class="about"><div class="about-icon">🎀🧶</div><div><h2>A little hello from Yumika</h2><p>Welcome to my atelier! This is a happy place for crochet lovers, cute creations and patterns made to bring a little joy to your day. Thank you for supporting handmade creativity.</p></div></div></section>
-<section class="wrap" id="newsletter"><div class="newsletter"><div class="eyebrow">♡ little updates ♡</div><h2>Let's keep in touch!</h2><p>New patterns, cozy inspiration and atelier news are on their way.</p><form class="signup" id="signup"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit">Count me in ♡</button></form><p id="signupMessage" style="font-size:.82rem"></p><div class="note">Newsletter sign-up is a design preview and is not connected yet.</div></div></section>
-</main><footer><div class="wrap">Made with ♡ and a little bit of yarn<br><strong>Yumika's Atelier</strong> · © <span id="year"></span></div></footer>
-<script>
-let currentFilter='all';
-const grid=document.getElementById('patternGrid');
-function safeText(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function renderPatterns(patterns){
- const shown=patterns.filter(p=>currentFilter==='all'||p.type===currentFilter);
- if(!shown.length){grid.innerHTML='<div class="empty">No patterns in this category just yet ♡</div>';return;}
- grid.innerHTML=shown.map(p=>{
-  const isPaid=p.type==='paid';
-  const art=p.image?`<img src="${safeText(p.image)}" alt="${safeText(p.title)}">`:`<div class="pattern-art">${safeText(p.emoji||'🧶')}</div>`;
-  let action=isPaid?'<span class="small-btn">Coming soon</span>':(p.pdf?`<a class="small-btn" href="${safeText(p.pdf)}" download>Download PDF</a>`:'<span class="small-btn">Coming soon</span>');
-  return `<article class="pattern">${art}<div class="pattern-body"><span class="tag ${isPaid?'paid':''}">${isPaid?'PREMIUM':'FREE PATTERN'}</span><h3>${safeText(p.title)}</h3><p>${safeText(p.description)}</p><div class="pattern-foot"><span class="price">${isPaid?(p.price?safeText(p.price):'Coming soon'):'Free'}</span>${action}</div></div></article>`;
- }).join('');
+:root {
+  color-scheme: light;
+  --bg: #fffaff;
+  --surface: #ffffff;
+  --surface-soft: #f8f1ff;
+  --ink: #514466;
+  --muted: #857995;
+  --deep: #7653a6;
+  --line: #eadff7;
+  --accent: #f8e9f4;
+  --hero: linear-gradient(135deg,#f3eaff,#fff5fb 65%,#f8f2ff);
+  --shadow: 0 12px 35px rgba(111,77,151,.10);
 }
-fetch('./patterns.json').then(r=>{if(!r.ok)throw new Error('Could not load patterns');return r.json();}).then(renderPatterns).catch(()=>{grid.innerHTML='<div class="empty">Patterns are being prepared. Please check back soon ♡</div>';});
-document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');currentFilter=b.dataset.filter;fetch('./patterns.json').then(r=>r.json()).then(renderPatterns);}));
-document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
-document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
-document.getElementById('signup').addEventListener('submit',e=>{e.preventDefault();document.getElementById('signupMessage').textContent='Thank you! Newsletter sign-up will be connected soon ♡';e.target.reset();});
-document.getElementById('year').textContent=new Date().getFullYear();
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #191522;
+  --surface: #261e32;
+  --surface-soft: #332640;
+  --ink: #f1e8fa;
+  --muted: #c0b1ce;
+  --deep: #d0aaf5;
+  --line: #493958;
+  --accent: #49334e;
+  --hero: linear-gradient(135deg,#382849,#302334 65%,#292039);
+  --shadow: 0 12px 35px rgba(0,0,0,.22);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Trebuchet MS","Segoe UI",sans-serif;
+  background: var(--bg);
+  transition: background .25s, color .25s;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+
+.wrap {
+  width: min(1120px,calc(100% - 36px));
+  margin: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 4px 18px rgba(80,50,100,.04);
+}
+
+.nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--deep);
+  font-weight: 800;
+  font-size: 1.15rem;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--surface-soft);
+  font-size: 1.35rem;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+nav a:hover { color: var(--deep); }
+
+.theme-toggle, .menu {
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+  color: var(--deep);
+  padding: 10px 13px;
+  border-radius: 14px;
+  font-weight: 700;
+}
+
+.theme-toggle:hover, .menu:hover {
+  transform: translateY(-1px);
+}
+
+.menu { display: none; }
+
+.hero { padding: 54px 0 38px; }
+
+.hero-card {
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background: var(--hero);
+  box-shadow: var(--shadow);
+  padding: clamp(30px,6vw,72px);
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 24px;
+}
+
+.eyebrow {
+  color: var(--deep);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: .75rem;
+}
+
+h1 {
+  font: 600 clamp(2.5rem,6vw,4.7rem)/1.03 Georgia,serif;
+  color: var(--deep);
+  margin: 14px 0;
+}
+
+.hero p {
+  color: var(--muted);
+  line-height: 1.75;
+  max-width: 540px;
+  font-size: 1.05rem;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 22px;
+  background: var(--deep);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 7px 18px rgba(118,83,166,.2);
+}
+
+.btn.secondary {
+  background: var(--surface);
+  color: var(--deep);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+
+.hero-art {
+  min-height: 230px;
+  display: grid;
+  place-items: center;
+}
+
+.yarn {
+  width: 195px;
+  height: 195px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 6rem;
+  background: linear-gradient(145deg,#d9c4fa,#b18add);
+  box-shadow: inset -12px -15px 25px #8866b344,0 22px 35px #9876bd33;
+}
+
+section { padding: 32px 0 50px; }
+
+.section-head {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.section-head h2 {
+  font: 600 clamp(1.8rem,4vw,2.5rem) Georgia,serif;
+  color: var(--deep);
+  margin: 0 0 9px;
+}
+
+.section-head p { color: var(--muted); margin: 0; }
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin: 22px 0 28px;
+}
+
+.filter {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  padding: 9px 16px;
+  border-radius: 999px;
+}
+
+.filter.active, .filter:hover {
+  background: var(--surface-soft);
+  color: var(--deep);
+  border-color: var(--deep);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.pattern {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform .2s;
+}
+
+.pattern:hover { transform: translateY(-4px); }
+
+.pattern img, .pattern-art {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: grid;
+  place-items: center;
+  font-size: 5rem;
+  background: var(--surface-soft);
+}
+
+.pattern-body { padding: 19px; }
+
+.tag {
+  display: inline-block;
+  background: var(--surface-soft);
+  color: var(--deep);
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+.tag.paid { background: var(--accent); }
+
+.pattern h3 { margin: 12px 0 7px; color: var(--ink); }
+
+.pattern p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.55;
+  min-height: 44px;
+}
+
+.pattern-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.price { color: var(--deep); font-weight: 800; }
+
+.small-btn {
+  display: inline-block;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--deep);
+  border-radius: 999px;
+  padding: 8px 13px;
+  font-weight: 700;
+}
+
+.empty { text-align: center; color: var(--muted); padding: 25px; }
+
+.note {
+  margin-top: 18px;
+  padding: 13px 16px;
+  border-radius: 14px;
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  align-items: center;
+  gap: 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: 30px;
+}
+
+.about-icon {
+  background: var(--surface-soft);
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  font-size: 5rem;
+}
+
+.about h2, .newsletter h2 {
+  color: var(--deep);
+  font: 600 2rem Georgia,serif;
+  margin: 0 0 10px;
+}
+
+.about p, .newsletter p {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.newsletter {
+  text-align: center;
+  background: var(--hero);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 38px 22px;
+}
+
+.signup {
+  display: flex;
+  gap: 8px;
+  max-width: 440px;
+  margin: 20px auto 0;
+}
+
+.signup input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 13px 17px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.signup button {
+  border: 0;
+  border-radius: 999px;
+  padding: 0 20px;
+  background: var(--deep);
+  color: white;
+  font-weight: 700;
+}
+
+footer {
+  padding: 28px 0 38px;
+  color: var(--muted);
+  text-align: center;
+  font-size: .88rem;
+}
+
+footer strong { color: var(--deep); }
+
+@media(max-width:760px) {
+  .hero-card { grid-template-columns: 1fr; text-align: center; }
+  .hero p { margin: auto; }
+  .actions { justify-content: center; }
+  .grid { grid-template-columns: 1fr 1fr; }
+  .about { grid-template-columns: 1fr; }
+  .nav-right { gap: 8px; }
+  nav {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+  }
+  nav.open { display: flex; }
+  .menu { display: block; }
+}
+
+@media(max-width:480px) {
+  .grid { grid-template-columns: 1fr; }
+  .signup { flex-direction: column; }
+  .signup button { padding: 13px; }
+  .brand { font-size: 1rem; }
+}
+</style>
+
+<script>
+(function () {
+  const saved = localStorage.getItem("yumika-theme");
+  const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = saved || (systemDark ? "dark" : "light");
+})();
 </script>
-</body></html>
+</head>
+
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">
+      <span class="brand-mark">🧶</span>
+      Yumika's Atelier ♡
+    </a>
+    <div class="nav-right">
+      <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#patterns">Patterns</a>
+        <a href="#about">About</a>
+        <a href="#newsletter">Stay in touch</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">🌙</button>
+      <button class="menu" id="menu" type="button" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div class="hero-card">
+      <div>
+        <div class="eyebrow">♡ a little handmade happiness ♡</div>
+        <h1>Welcome to<br>Yumika's Atelier</h1>
+        <p>A cozy little corner filled with crochet patterns, tiny treasures and lots of handmade love.
+        Pick up your hook and let's make something adorable!</p>
+        <div class="actions">
+          <a class="btn" href="#patterns">Explore patterns ✧</a>
+          <a class="btn secondary" href="#about">Meet the maker</a>
+        </div>
+      </div>
+      <div class="hero-art"><div class="yarn">🧶</div></div>
+    </div>
+  </div>
+
+  <section class="wrap" id="patterns">
+    <div class="section-head">
+      <h2>Little patterns, lots of love ♡</h2>
+      <p>Find your next cozy crochet project.</p>
+    </div>
+    <div class="filters">
+      <button class="filter active" data-filter="all">All patterns</button>
+      <button class="filter" data-filter="free">Free patterns</button>
+      <button class="filter" data-filter="paid">Premium patterns</button>
+    </div>
+    <div class="grid" id="patternGrid">
+      <p class="empty">Loading patterns… ♡</p>
+    </div>
+    <div class="note">
+      To add a pattern, upload its photo and PDF to GitHub, then add its details to
+      <strong>patterns.json</strong>. See the README for the easy steps.
+      Paid checkout will be connected after Stripe is set up.
+    </div>
+  </section>
+
+  <section class="wrap" id="about">
+    <div class="about">
+      <div class="about-icon">🎀🧶</div>
+      <div>
+        <h2>A little hello from Yumika</h2>
+        <p>Welcome to my atelier! This is a happy place for crochet lovers, cute creations and patterns made to bring a little joy to your day. Thank you for supporting handmade creativity.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="newsletter">
+    <div class="newsletter">
+      <div class="eyebrow">♡ little updates ♡</div>
+      <h2>Let's keep in touch!</h2>
+      <p>New patterns, cozy inspiration and atelier news are on their way.</p>
+      <form class="signup" id="signup">
+        <input type="email" placeholder="Your email address" aria-label="Your email address" required>
+        <button type="submit">Count me in ♡</button>
+      </form>
+      <p id="signupMessage" style="font-size:.82rem"></p>
+      <div class="note">Newsletter sign-up is a design preview and is not connected yet.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Made with ♡ and a little bit of yarn<br>
+    <strong>Yumika's Atelier</strong> · © <span id="year"></span>
+  </div>
+</footer>
+
+<script>
+let currentFilter = "all";
+const grid = document.getElementById("patternGrid");
+
+function safeText(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+  }[c]));
+}
+
+function renderPatterns(patterns) {
+  const shown = patterns.filter(p => currentFilter === "all" || p.type === currentFilter);
+
+  if (!shown.length) {
+    grid.innerHTML = '<div class="empty">No patterns in this category just yet ♡</div>';
+    return;
+  }
+
+  grid.innerHTML = shown.map(p => {
+    const isPaid = p.type === "paid";
+    const art = p.image
+      ? `<img src="${safeText(p.image)}" alt="${safeText(p.title)}">`
+      : `<div class="pattern-art">${safeText(p.emoji || "🧶")}</div>`;
+
+    const action = isPaid
+      ? '<span class="small-btn">Coming soon</span>'
+      : (p.pdf
+        ? `<a class="small-btn" href="${safeText(p.pdf)}" download>Download PDF</a>`
+        : '<span class="small-btn">Coming soon</span>');
+
+    return `<article class="pattern">
+      ${art}
+      <div class="pattern-body">
+        <span class="tag ${isPaid ? "paid" : ""}">${isPaid ? "PREMIUM" : "FREE PATTERN"}</span>
+        <h3>${safeText(p.title)}</h3>
+        <p>${safeText(p.description)}</p>
+        <div class="pattern-foot">
+          <span class="price">${isPaid ? (p.price ? safeText(p.price) : "Coming soon") : "Free"}</span>
+          ${action}
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+function loadPatterns() {
+  fetch("./patterns.json")
+    .then(r => {
+      if (!r.ok) throw new Error("Could not load patterns");
+      return r.json();
+    })
+    .then(renderPatterns)
+    .catch(() => {
+      grid.innerHTML = '<div class="empty">Patterns are being prepared. Please check back soon ♡</div>';
+    });
+}
+
+loadPatterns();
+
+document.querySelectorAll(".filter").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    currentFilter = button.dataset.filter;
+    loadPatterns();
+  });
+});
+
+const themeToggle = document.getElementById("themeToggle");
+
+function updateThemeButton() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  themeToggle.textContent = dark ? "☀️" : "🌙";
+  themeToggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+}
+
+themeToggle.addEventListener("click", () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  localStorage.setItem("yumika-theme", next);
+  updateThemeButton();
+});
+
+updateThemeButton();
+
+// Follow device changes until the visitor chooses a theme manually.
+const deviceTheme = window.matchMedia("(prefers-color-scheme: dark)");
+deviceTheme.addEventListener("change", event => {
+  if (!localStorage.getItem("yumika-theme")) {
+    document.documentElement.dataset.theme = event.matches ? "dark" : "light";
+    updateThemeButton();
+  }
+});
+
+document.getElementById("menu").addEventListener("click", () => {
+  document.getElementById("nav").classList.toggle("open");
+});
+
+document.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", () => document.getElementById("nav").classList.remove("open"));
+});
+
+document.getElementById("signup").addEventListener("submit", event => {
+  event.preventDefault();
+  document.getElementById("signupMessage").textContent =
+    "Thank you! Newsletter sign-up will be connected soon ♡";
+  event.target.reset();
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
