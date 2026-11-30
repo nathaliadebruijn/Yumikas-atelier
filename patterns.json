@@ -4,8 +4,8 @@
     "description": "A cute little handmade bunny keychain! Perfect for adding a touch of kawaii to your keys or bag.",
     "type": "free",
     "emoji": "🐰",
-    "image": "images/bunny-keychain.png",
-    "pdf": "patterns/bunny-keychain.pdf",
+    "image": "bunny-keychain.png",
+    "pdf": "bunny-keychain.pdf",
     "price": ""
   },
   {
