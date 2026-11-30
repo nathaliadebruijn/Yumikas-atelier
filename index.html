@@ -594,7 +594,28 @@ footer {
   document.documentElement.dataset.theme = saved || (systemDark ? "dark" : "light");
 })();
 </script>
+
+<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
+<script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+
 </head>
+
+<script>
+  window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
+  window.LOCALE = 'en';
+  window.EMAIL_INVALID_MESSAGE = "Please enter a valid email address.";
+  window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank.";
+  window.GENERIC_INVALID_MESSAGE = "Please check your information and try again.";
+  window.translation = {
+    common: {
+      selectedList: '{quantity} list selected',
+      selectedLists: '{quantity} lists selected',
+      selectedOption: '{quantity} selected',
+      selectedOptions: '{quantity} selected'
+    }
+  };
+  var AUTOHIDE = Boolean(0);
+</script>
 
 <body>
 <header>
@@ -666,19 +687,58 @@ footer {
     </div>
   </section>
 
-  <section class="wrap" id="newsletter">
-    <div class="newsletter">
-      <div class="eyebrow">♡ little updates ♡</div>
-      <h2>Let's keep in touch!</h2>
-      <p>New patterns, cozy inspiration and atelier news are on their way.</p>
-      <form class="signup" id="signup">
-        <input type="email" placeholder="Your email address" aria-label="Your email address" required>
-        <button type="submit">Count me in ♡</button>
-      </form>
-      <p id="signupMessage" style="font-size:.82rem"></p>
-      <div class="note">Newsletter sign-up is a design preview and is not connected yet.</div>
+ 
+<section class="wrap" id="newsletter">
+  <div class="newsletter">
+    <div class="eyebrow">♡ little updates ♡</div>
+    <h2>Join the Yumika's Atelier family!</h2>
+    <p>Get adorable new crochet patterns, cozy inspiration and little updates delivered straight to your inbox! 💜</p>
+
+  
+<div class="sib-form" style="text-align:center; background-color:#f8f3ff;">
+  <div id="sib-form-container" class="sib-form-container">
+
+    <div id="error-message" class="sib-form-message-panel">
+      <span>Your subscription could not be saved. Please try again.</span>
     </div>
-  </section>
+
+    <div id="success-message" class="sib-form-message-panel">
+      <span>You're officially part of the Yumika's Atelier family! 💜</span>
+    </div>
+
+    <div id="sib-container" class="sib-container--large sib-container--vertical"
+      style="max-width:540px; margin:auto; text-align:center; background-color:#fff; border:1px solid #C0CCD9; border-radius:12px; padding:16px;">
+
+      <form id="sib-form" method="POST"
+        action="https://8252e374.sibforms.com/serve/MUIFALOjj5Bb5-jT3QwdZrSLA89idH9_xAmajHrmjFu-CWt1lxOBnnocZUBLp5JHcf8iRWe2RDpg9j30VSYLw3KO_NTir2hqSytLM-R095wxQF8ciWaQN9xVLNOcHgU-HxhofIUYL5RfeACOuiGNTCujnzRPl3XnHZTxZ1llgYJocyTzMrIPJlPIy9Ntxkp_yU0pTVLvj0gimnRa7Q=="
+        data-type="subscription">
+
+        <p style="font-size:24px; font-weight:bold; color:#514365;">♡ Newsletter ♡</p>
+        <p style="color:#514365;">Subscribe for cozy crochet updates!</p>
+
+        <input type="email" id="EMAIL" name="EMAIL"
+          placeholder="Your email address" autocomplete="email" required
+          style="width:100%; box-sizing:border-box; padding:14px; border:1px solid #c9a6e8; border-radius:10px;">
+
+        <p style="padding:10px;">
+          <button type="submit"
+            style="background:#c9a6e8; color:white; border:0; border-radius:20px; padding:13px 28px; font-weight:bold; cursor:pointer;">
+            Subscribe ♡
+          </button>
+        </p>
+
+        <input type="text" name="email_address_check" value="" style="display:none;">
+        <input type="hidden" name="locale" value="en">
+
+      </form>
+    </div>
+  </div>
+</div>
+
+
+  </div>
+</section>
+
 </main>
 
 <footer>
