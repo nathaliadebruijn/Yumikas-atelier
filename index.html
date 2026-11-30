@@ -557,6 +557,34 @@ footer {
   }
 }
 
+/* ♡ Our little atelier bunny ♡ */
+
+.bunny-yarn {
+  display: block;
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  object-fit: contain;
+  margin: auto;
+  filter: drop-shadow(0 12px 18px rgba(118,83,166,.18));
+  animation: bunnyFloat 4s ease-in-out infinite;
+}
+
+@keyframes bunnyFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@media(max-width:760px) {
+  .bunny-yarn {
+    max-width: 320px;
+  }
+}
+
 </style>
 
 <script>
