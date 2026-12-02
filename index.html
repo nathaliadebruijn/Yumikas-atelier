@@ -615,10 +615,19 @@ footer {
 }
 
 .faq-list details {
-  background: var(--surface-soft)
-  border: 1px solid #C9A6E8;
-  border-radius: 15px;
-  padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(201, 166, 232, 0.45);
+    border-radius: 18px;
+    padding: 18px 22px;
+    box-shadow: 0 4px 12px rgba(81, 67, 101, 0.06);
+    transition: all 0.25s ease;
+}
+
+.faq-list details:hover {
+    border-color: #C9A6E8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(81, 67, 101, 0.12);
+}
 }
 
 .faq-list summary {
