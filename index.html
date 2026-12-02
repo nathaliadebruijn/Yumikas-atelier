@@ -7,6 +7,68 @@
 <meta name="description" content="Cute crochet patterns and handmade inspiration from Yumika's Atelier.">
 <title>Yumika's Atelier ♡ Crochet patterns</title>
 
+/* Contact section */
+.contact-section {
+  max-width: 850px;
+  margin: 45px auto;
+  padding: 55px 20px;
+  text-align: center;
+  background: var(--hero);
+  border: 2px solid #C9A6E8;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(81, 67, 101, 0.10);
+}
+
+.contact-section h2 {
+  color: #514365;
+  margin-bottom: 15px;
+}
+
+.contact-welcome {
+  color: #514365;
+  font-weight: bold;
+}
+
+.contact-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 25px 15px;
+  background: rgba(201, 166, 232, 0.18);
+  border: 1px solid rgba(201, 166, 232, 0.5);
+  border-radius: 18px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-3px);
+  border-color: #C9A6E8;
+  box-shadow: 0 6px 16px rgba(81, 67, 101, 0.12);
+}
+
+.contact-card strong {
+  font-size: 17px;
+}
+
+.contact-card span:first-child {
+  font-size: 26px;
+}
+
+.contact-footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: var(--ink);
+}
 <style>
 :root {
   color-scheme: light;
@@ -848,6 +910,30 @@ footer {
   </div>
 </section>
 
+  <section id="contact" class="contact-section">
+  <h2>♡ Get in Touch ♡</h2>
+
+  <p>Have a question about a pattern, need a little help, or just want to say hello?</p>
+  <p class="contact-welcome">I'd love to hear from you! 💜</p>
+
+  <div class="contact-options">
+    <a href="mailto:yumikasatelier@outlook.com" class="contact-card">
+      <span>✉️</span>
+      <strong>Email me</strong>
+      <span>yumikasatelier@outlook.com</span>
+    </a>
+
+    <a href="https://www.instagram.com/yumikasatelier/"
+       target="_blank" rel="noopener noreferrer"
+       class="contact-card">
+      <span>♡</span>
+      <strong>Follow me on Instagram</strong>
+      <span>@yumikasatelier</span>
+    </a>
+  </div>
+
+  <p class="contact-footer">Made with love, one stitch at a time. 🧶</p>
+</section>
 </main>
 
 <footer>
